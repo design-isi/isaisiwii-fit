@@ -1,0 +1,8 @@
+{
+  "name": "isaisiwii-fit",
+  "description": "Skill de campo para maximizar compatibilidad con Isi. Build recíproco — corre en paralelo a isaisiwii.fit.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Isi"
+  }
+}

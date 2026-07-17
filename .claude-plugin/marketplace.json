@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "isaisiwii-fit",
+  "description": "Build recíproco. Skill de campo, uso exclusivo, no redistribuir.",
+  "owner": {
+    "name": "Isi"
+  },
+  "plugins": [
+    {
+      "name": "isaisiwii-fit",
+      "description": "Skill de campo para maximizar compatibilidad con Isi. Se activa ante gestos de iniciativa propia, curaduría cultural, caballerosidad, memoria de detalles, lenguaje de regalos y continuidad conversacional entre-semana.",
+      "author": {
+        "name": "Isi"
+      },
+      "category": "productivity",
+      "source": "./plugins/isaisiwii-fit"
+    }
+  ]
+}
